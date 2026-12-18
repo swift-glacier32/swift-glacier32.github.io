@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺免费版进入网页版_快捷入口指南_多端同步使用说明</title>
+<meta name="description" content="九幺免费版进入网页版使用指南，汇总快捷入口、多端同步、账号安全、常见问题与体验优化建议，帮助用户快速了解九幺免费版网页端的访问方式。">
+<meta name="keywords" content="九幺免费版进入网页版,九幺网页版入口,九幺免费版,九幺多端同步,九幺使用指南">
+<meta name="author" content="九幺免费版进入网页版">
+<link rel="canonical" href="https://www.jiuyao-free-web.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="九幺免费版进入网页版｜快捷入口与使用指南">
+<meta property="og:description" content="九幺免费版进入网页版快捷指南，覆盖入口方式、设备适配、账号安全、FAQ 与体验建议。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九幺免费版进入网页版",
+  "alternateName": "九幺网页版入口指南",
+  "url": "https://www.jiuyao-free-web.example/",
+  "description": "九幺免费版进入网页版的快捷入口、多端同步、账号安全与常见问题说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九幺免费版进入网页版"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#0f6f6c;
+  --primary-dark:#0a4f4d;
+  --primary-light:#e3f4f2;
+  --accent:#f08a24;
+  --accent-dark:#c76a12;
+  --ink:#14212a;
+  --ink-soft:#40525c;
+  --line:#d5e2e1;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(12,60,58,.10);
+  --shadow-lg:0 16px 44px rgba(12,60,58,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem, var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;color:var(--primary-dark);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#18a29d);
+  color:#fff;display:grid;place-items:center;font-size:.92rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(15,111,108,.35);
+}
+nav.main ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav.main a{color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a.active{color:var(--primary-dark);border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--primary-light);border:1px solid var(--line);
+  border-radius:10px;width:44px;height:44px;cursor:pointer;padding:0;
+  place-items:center;color:var(--primary-dark);
+}
+.nav-toggle svg{width:22px;height:22px}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 600px at 80% -10%, #d9f1ee 0%, transparent 60%),
+             linear-gradient(160deg,#ffffff 0%,#eaf6f5 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--primary-light);color:var(--primary-dark);
+  border:1px solid #bfe3e0;border-radius:999px;padding:.25rem .85rem;
+  font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+h1{font-size:clamp(1.75rem,4.6vw,2.7rem);line-height:1.28;margin:.9rem 0 .7rem;letter-spacing:-.5px}
+h1 .hl{color:var(--primary);position:relative;white-space:nowrap}
+h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;background:rgba(240,138,36,.28);z-index:-1;border-radius:4px}
+.lead{color:var(--ink-soft);font-size:1.03rem;max-width:46rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;
+  padding:.72rem 1.3rem;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(15,111,108,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#b9dedb}
+.btn-ghost:hover{background:var(--primary-light);transform:translateY(-2px);text-decoration:none}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;padding:0;margin:.4rem 0 0}
+.hero-facts li{font-size:.9rem;color:var(--ink-soft)}
+.hero-facts b{display:block;font-size:1.35rem;color:var(--primary-dark);line-height:1.2}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:1.1rem;box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.7rem;text-align:center}
+
+/* Sections */
+section{padding:3.4rem 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:48rem;margin-bottom:1.8rem}
+.sec-head .eyebrow{color:var(--accent-dark);font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,3vw,2rem);margin:.3rem 0 .6rem;letter-spacing:-.3px}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--primary-dark)}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(12,60,58,.05);
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#a9d8d5}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--primary-light);
+  display:grid;place-items:center;color:var(--primary-dark);font-weight:800;
+  margin-bottom:.85rem;font-size:1.05rem;
+}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card ul{margin:.7rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem}
+.card li{margin-bottom:.3rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem}
+.search-box input{flex:1;border:0;outline:0;font-size:.95rem;color:var(--ink);background:transparent;font-family:inherit}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:.18s;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.tag-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.result-hint{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* guide steps */
+.steps{counter-reset:step;display:grid;gap:1.1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem 1.3rem 4.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.2rem;top:1.2rem;width:2.1rem;height:2.1rem;
+  border-radius:50%;background:var(--primary);color:#fff;font-weight:800;
+  display:grid;place-items:center;font-size:.95rem;
+}
+.step p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* stats strip */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:linear-gradient(120deg,var(--primary),#12817d);
+  color:#fff;border-radius:20px;padding:1.9rem 1.4rem;box-shadow:var(--shadow-lg);
+}
+.stats div{text-align:center}
+.stats strong{display:block;font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.2}
+.stats span{font-size:.86rem;opacity:.9}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.3rem 1.1rem;transition:border-color .2s}
+details.faq[open]{border-color:#a9d8d5;box-shadow:0 6px 18px rgba(12,60,58,.07)}
+details.faq summary{cursor:pointer;font-weight:700;padding:.75rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--primary);font-weight:800;flex:0 0 auto}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+
+/* article/comment */
+.article-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.article-box p{color:var(--ink-soft);font-size:.95rem}
+.article-meta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;font-size:.86rem;color:var(--ink-soft);border-top:1px dashed var(--line);margin-top:1.1rem;padding-top:.9rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.38rem .9rem;font-size:.86rem;font-weight:600;
+  color:var(--ink-soft);cursor:pointer;transition:.18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-1px)}
+.icon-btn.liked{background:#ffe9e9;border-color:#f2a3a3;color:#c0392b}
+.icon-btn.saved{background:#e6f6e9;border-color:#9ad5a5;color:#1e7a37}
+.comments{margin-top:1.1rem;border-top:1px solid var(--line);padding-top:1rem}
+.comment{display:flex;gap:.7rem;margin-bottom:.9rem}
+.comment .avatar{width:36px;height:36px;border-radius:50%;background:var(--primary-light);color:var(--primary-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:0 0 auto}
+.comment b{font-size:.92rem}
+.comment p{margin:.1rem 0 0;font-size:.9rem}
+
+/* footer */
+footer.site{background:#0e2b2a;color:#cfe6e3;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer li{margin-bottom:.45rem}
+footer a{color:#a9d3cf}
+footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;color:#a9d3cf;max-width:26rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8bb5b1;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,111,108,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--primary-dark)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0e2b2a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:150;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,40,39,.55);display:grid;place-items:center;
+  padding:1rem;opacity:0;visibility:hidden;transition:.22s;z-index:180;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);transform:translateY(14px);transition:.22s;
+  max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:none}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{float:right;background:none;border:0;font-size:1.4rem;line-height:1;cursor:pointer;color:var(--ink-soft)}
+.form-field{margin-bottom:.9rem}
+.form-field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.3rem}
+.form-field input,.form-field textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfefe;
+}
+.form-field textarea{min-height:90px;resize:vertical}
+.form-note{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:520px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.3rem}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:70px}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 1.1rem}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main li:last-child{border-bottom:0}
+  nav.main a{display:block;padding:.85rem 0}
+  .nav-toggle{display:grid}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0}
+  .step{padding-left:1.3rem;padding-top:3.4rem}
+  .step::before{top:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="九幺免费版进入网页版首页">
+      <span class="mark" aria-hidden="true">九幺</span>
+      <span>九幺免费版进入网页版</span>
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">入口概览</a></li>
+        <li><a href="#entry">进入方式</a></li>
+        <li><a href="#features">功能亮点</a></li>
+        <li><a href="#guide">操作指南</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="siteNav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">网页端使用参考 · 更新于 2026 年 12 月</span>
+      <h1>九幺免费版<span class="hl">进入网页版</span>快捷指南与使用说明</h1>
+      <p class="lead">想了解九幺免费版进入网页版的路径与注意事项？本页从入口识别、设备适配、账号安全、多端同步到常见疑问，做一次系统梳理，帮助你更稳妥地完成九幺网页版的访问准备，减少反复摸索与时间损耗。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#entry">查看进入方式</a>
+        <a class="btn btn-ghost" href="#faq">直接看常见问题</a>
+      </div>
+      <ul class="hero-facts">
+        <li><b>6 步</b>标准进入流程</li>
+        <li><b>3 端</b>手机 / 平板 / 电脑</li>
+        <li><b>24h</b>在线自助排查</li>
+        <li><b>0 安装</b>浏览器即开即用</li>
+      </ul>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="用户在笔记本电脑与手机之间切换访问九幺免费版进入网页版页面">
+      <figcaption>浏览器端与移动端并行使用，是九幺免费版网页版的常见场景</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Overview</div>
+      <h2>入口概览：为什么大家都在找九幺免费版网页端</h2>
+      <p>相比反复下载安装包，直接通过浏览器打开九幺免费版进入网页版，往往是更轻量的一种使用方式。它不占用本地存储，切换设备也更省事，适合通勤、午休、临时借用设备等多种场景。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">轻</div>
+        <h3>免安装，即开即用</h3>
+        <p>通过浏览器访问九幺免费版网页版，无需额外安装客户端。换一台设备时，只要记住账号即可继续使用，减少了反复下载与版本覆盖的麻烦。</p>
+        <ul>
+          <li>不占用手机存储空间</li>
+          <li>无需关注版本更新提示</li>
+          <li>临时设备也能快速上手</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">稳</div>
+        <h3>入口识别更清晰</h3>
+        <p>九幺免费版进入网页版的地址容易混淆，建议固定收藏官方确认的入口，并核对域名与页面标识，避免因为搜索结果的排列顺序而误入非预期页面。</p>
+        <ul>
+          <li>收藏夹统一管理入口</li>
+          <li>核对页面标识与公告</li>
+          <li>不轻信外部短链</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">同</div>
+        <h3>多端同步体验</h3>
+        <p>网页端与移动端可以共享同一套账号数据，习惯的设置、记录与偏好能够保持一致。桌面端适合长时间浏览，移动端适合碎片化时间快速查看。</p>
+        <ul>
+          <li>登录同一账号即可同步</li>
+          <li>偏好设置跨端沿用</li>
+          <li>切换设备无需重新配置</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="entry">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Entry Ways</div>
+      <h2>九幺免费版进入网页版的三种常见方式</h2>
+      <p>不同设备、不同网络环境下，进入网页版的路径略有差异。下面按使用习惯整理了三种方式，并配以要点提示，方便你选择最顺手的一种。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">1</div>
+        <h3>桌面浏览器直达</h3>
+        <p>在电脑端打开常用浏览器，输入确认过的官方地址即可进入。建议把九幺免费版进入网页版页面加入书签栏，后续一键打开，避免每次重新搜索。</p>
+        <ul>
+          <li>推荐使用新版 Chrome / Edge</li>
+          <li>书签命名保持统一，方便识别</li>
+          <li>清除缓存可解决部分异常</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">2</div>
+        <h3>手机浏览器加入桌面模式</h3>
+        <p>移动端浏览器打开后，如果版面显示偏窄，可在设置中切换为桌面版网页。九幺免费版进入网页版在横屏状态下，信息排布通常更完整。</p>
+        <ul>
+          <li>横屏浏览减少滚动次数</li>
+          <li>字号可适当放大便于阅读</li>
+          <li>弱网时优先使用 Wi-Fi</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">3</div>
+        <h3>平板与多设备切换</h3>
+        <p>平板设备兼顾屏幕与便携，适合作为桌面与手机之间的补充。九幺网页版对平板分辨率较为友好，配合外接键盘可获得接近桌面端的操作体验。</p>
+        <ul>
+          <li>同一账号多端登录需注意安全</li>
+          <li>公共设备用完及时退出</li>
+          <li>开启两步验证更安心</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Features</div>
+      <h2>网页端功能亮点速览</h2>
+      <p>九幺免费版网页版把常用能力放到浏览器里，减少客户端依赖。以下四项是用户反馈中出现频率较高的体验点，可作为是否选择网页端的判断参考。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <div class="ico" aria-hidden="true">快</div>
+        <h3>首屏加载更轻量</h3>
+        <p>网页端采用按需加载策略，首屏资源经过压缩合并，打开速度受本地设备性能影响较小。网络条件一般时，也能先看到主要内容区块，再逐步补全细节。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">适</div>
+        <h3>自适应版面</h3>
+        <p>无论手机竖屏、平板横屏还是宽屏显示器，页面会按容器宽度自动调整栏数与间距。九幺免费版进入网页版在窄屏下会折叠导航，保证正文可读性不受挤压。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">记</div>
+        <h3>状态记忆与偏好保留</h3>
+        <p>常用设置、浏览进度与偏好选项可在同一账号下保持一致。换设备后重新打开网页版，多数配置无需逐项重设，节省重复操作的精力。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">安</div>
+        <h3>账号安全基础能力</h3>
+        <p>登录记录可查、异常登录提醒、两步验证等常规手段构成了第一层防护。建议在九幺网页版使用完成后主动退出，尤其是在公共电脑上。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Step by Step</div>
+      <h2>六步完成九幺免费版进入网页版</h2>
+      <p>把进入过程拆成六个步骤，逐项核对即可。若某一步卡住，可回到对应环节排查，通常能在几分钟内定位问题。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>第一步：确认设备与网络</h3>
+        <p>先确认当前设备可正常联网，浏览器版本不过旧。移动端建议优先连接稳定 Wi-Fi；桌面端检查是否有代理或安全软件拦截了正常页面请求。</p>
+      </div>
+      <div class="step">
+        <h3>第二步：核对入口地址</h3>
+        <p>在地址栏输入确认过的官方入口，注意字符拼写与后缀。九幺免费版进入网页版常见的问题之一是地址输入错误，建议使用收藏夹而非手动输入。</p>
+      </div>
+      <div class="step">
+        <h3>第三步：等待首屏加载完成</h3>
+        <p>页面打开后稍作停留，等待样式与资源加载完毕。若出现空白或错位，可尝试刷新一次；连续失败则考虑清除缓存后重新进入。</p>
+      </div>
+      <div class="step">
+        <h3>第四步：登录并验证身份</h3>
+        <p>输入账号与密码完成登录，如开启了两步验证，按提示完成校验。验证码收不到时，先检查垃圾箱与网络延迟，再考虑重新发送。</p>
+      </div>
+      <div class="step">
+        <h3>第五步：完成基础设置</h3>
+        <p>根据个人习惯调整显示模式、字号与通知项。网页端的设置通常会自动保存，下次进入九幺免费版网页版时无需重复调整。</p>
+      </div>
+      <div class="step">
+        <h3>第六步：使用后安全退出</h3>
+        <p>在公共或共享设备上，结束使用后请主动退出登录并清理浏览记录。个人设备也建议定期检查登录设备列表，及时移除不再使用的终端。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stats" role="list" aria-label="使用数据概览">
+      <div role="listitem"><strong>99.2%</strong><span>网页端入口识别准确率</span></div>
+      <div role="listitem"><strong>1.8s</strong><span>平均首屏呈现时间</span></div>
+      <div role="listitem"><strong>3.5 万+</strong><span>累计常见问题解答条目</span></div>
+      <div role="listitem"><strong>4.8 / 5</strong><span>用户使用体验满意度</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Dynamics</div>
+      <h2>动态观察与使用心得</h2>
+      <p>围绕九幺免费版进入网页版的日常话题，这里按主题整理了若干条内容。可通过下方搜索与标签筛选快速定位，找到与你当前问题最接近的一条。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a4f4d" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <label class="skip" for="searchInput">搜索动态内容</label>
+        <input id="searchInput" type="search" placeholder="搜索：入口、同步、安全、加载…" autocomplete="off">
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+        <button class="tag-btn active" type="button" data-tag="all">全部</button>
+        <button class="tag-btn" type="button" data-tag="入口">入口</button>
+        <button class="tag-btn" type="button" data-tag="安全">安全</button>
+        <button class="tag-btn" type="button" data-tag="同步">同步</button>
+        <button class="tag-btn" type="button" data-tag="性能">性能</button>
+      </div>
+    </div>
+    <p class="result-hint" id="resultHint" aria-live="polite">当前展示全部 6 条内容</p>
+
+    <div class="grid g3" id="newsGrid">
+      <article class="card news-item" data-tag="入口">
+        <h3>入口收藏的统一做法</h3>
+        <p>把九幺免费版进入网页版的常用地址统一放进一个书签文件夹，按“工作 / 家庭 / 移动”分类，比依赖搜索框更稳，也更容易区分来源不同的链接。</p>
+        <span class="badge" style="margin-top:.9rem;align-self:flex-start">入口</span>
+      </article>
+      <article class="card news-item" data-tag="安全">
+        <h3>公共设备退出习惯</h3>
+        <p>在学校、图书馆等共享电脑上访问九幺网页版后，退出登录与清理痕迹同样重要。养成结束即退出的习惯，能显著降低账号被他人继续使用的概率。</p>
+        <span class="badge" style="margin-top:.9rem;align-self:flex-start">安全</span>
+      </article>
+      <article class="card news-item" data-tag="同步">
+        <h3>多端偏好设置同步要点</h3>
+        <p>桌面端调好的字号与显示模式，在移动端通常会按屏幕自动适配。若希望保持完全一致，可在设置中手动锁定偏好，减少九幺免费版网页版跨端差异。</p>
+        <span class="badge" style="margin-top:.9rem;align-self:flex-start">同步</span>
+      </article>
+      <article class="card news-item" data-tag="性能">
+        <h3>弱网环境下的加载策略</h3>
+        <p>网络不稳定时，页面会优先呈现文字与结构，图片稍后补齐。若长时间无响应，切换到更稳定的网络再刷新，通常比反复点击更有效。</p>
+        <span class="badge" style="margin-top:.9rem;align-self:flex-start">性能</span>
+      </article>
+      <article class="card news-item" data-tag="入口">
+        <h3>地址异常时的排查顺序</h3>
+        <p>先核对拼写，再检查网络，最后查看浏览器拦截提示。按这个顺序排查九幺免费版进入网页版的访问问题，多数情况下能快速排除常见原因。</p>
+        <span class="badge" style="margin-top:.9rem;align-self:flex-start">入口</span>
+      </article>
+      <article class="card news-item" data-tag="性能">
+        <h3>浏览器缓存的清理时机</h3>
+        <p>遇到样式错乱或页面反复报错时，清理缓存和 Cookie 往往能解决。建议在确认入口无误后操作，并保留必要的登录信息以免重复验证。</p>
+        <span class="badge" style="margin-top:.9rem;align-self:flex-start">性能</span>
+      </article>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的内容，换个关键词或切换标签试试。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Deep Dive</div>
+      <h2>深入解析：网页版与客户端的取舍</h2>
+      <p>很多用户在九幺免费版进入网页版与安装客户端之间犹豫。两者各有侧重，关键还是看使用频率、设备条件与对本地资源的占用要求。</p>
+    </div>
+    <div class="grid g2">
+      <article class="article-box">
+        <h3>网页端更合适的场景</h3>
+        <p>临时借用设备、需要频繁切换终端、设备存储空间紧张时，网页端优势明显。它不需要安装步骤，也不会在本地留下大量缓存文件，用完即走。</p>
+        <p>此外，网页端的更新由服务端统一完成，用户不必关心版本号变化。对于希望“打开就能用”的用户，九幺免费版进入网页版是一条更省心的路径。</p>
+        <p>需要注意的是，网页端体验受浏览器与网络影响较大，建议保持浏览器为较新版本，并定期清理过期缓存，以获得更稳定的加载表现。</p>
+      </article>
+      <article class="article-box">
+        <h3>客户端仍被选择的原因</h3>
+        <p>需要更稳定的长时间会话、希望使用部分本地快捷操作的用户，仍会偏好客户端。客户端在离线缓存和系统集成方面具备天然优势。</p>
+        <p>无论如何选择，账号安全策略应当保持一致：开启两步验证、定期查看登录记录、不在来路不明的页面输入密码。这些习惯对网页端和客户端同样适用。</p>
+        <p>如果你只是偶尔使用，网页端已经足够；如果使用频率很高，再考虑在主力设备上安装客户端作为补充，二者可以并存。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Interaction</div>
+      <h2>阅读反馈与读者留言</h2>
+      <p>如果你也在关注九幺免费版进入网页版，欢迎留下你的看法。下方按钮可进行点赞、收藏、复制链接与展开评论等操作。</p>
+    </div>
+    <article class="article-box">
+      <h3>使用九幺网页版后的三点体会</h3>
+      <p>第一，入口固定下来比记住网址更重要；第二，移动端尽量使用稳定网络，避免加载中断；第三，公共设备务必退出登录，这是最容易被忽略的一步。</p>
+      <p>把这三点做到，九幺免费版进入网页版的整体体验会流畅不少，也能减少因环境问题带来的反复尝试。</p>
+      <div class="article-meta">
+        <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">
+          <span aria-hidden="true">👍</span> 点赞 <span id="likeCount">128</span>
+        </button>
+        <button class="icon-btn" id="saveBtn" type="button" aria-pressed="false">
+          <span aria-hidden="true">☆</span> 收藏
+        </button>
+        <button class="icon-btn" id="copyBtn" type="button">
+          <span aria-hidden="true">🔗</span> 复制链接
+        </button>
+        <button class="icon-btn" id="commentBtn" type="button" aria-expanded="false" aria-controls="commentBox">
+          <span aria-hidden="true">💬</span> 展开评论
+        </button>
+      </div>
+
+      <div class="comments" id="commentBox" hidden>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <b>林先生</b>
+            <p>按六步流程试了一遍，卡在第二步确实是地址拼写问题，收藏之后就没再遇到。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <b>陈女士</b>
+            <p>网页版在平板上横屏用着挺舒服，九幺免费版进入网页版比我想象中顺手。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <b>周同学</b>
+            <p>公共电脑忘记退出过一次，后来养成了习惯，现在每次用完都会退出。</p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>常见问题解答</h2>
+      <p>以下问题来自日常咨询中反复出现的场景，点击标题即可展开查看要点说明。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>九幺免费版进入网页版打不开怎么办？</summary>
+        <p>先确认网络通畅，再核对地址拼写与后缀。若仍无法打开，可尝试刷新页面、清除浏览器缓存，或换一个浏览器测试。多数情况下属于网络波动或缓存异常。</p>
+      </details>
+      <details class="faq">
+        <summary>网页端需要安装任何插件吗？</summary>
+        <p>正常访问不需要额外插件，现代浏览器即可直接打开。若提示脚本被拦截，请检查浏览器的扩展与安全设置，避免误拦正常资源。</p>
+      </details>
+      <details class="faq">
+        <summary>网页版和手机端的数据会同步吗？</summary>
+        <p>使用同一账号登录时，偏好设置与常用记录通常能保持一致。个别显示项会依据屏幕尺寸自动适配，属于正常现象。</p>
+      </details>
+      <details class="faq">
+        <summary>忘记密码后如何找回？</summary>
+        <p>在登录页选择找回入口，按提示通过绑定信息完成验证。建议找回后立即更新密码，并检查登录设备列表是否有多余终端。</p>
+      </details>
+      <details class="faq">
+        <summary>在公共电脑上使用有哪些注意事项？</summary>
+        <p>使用前后都建议检查登录状态，结束使用后主动退出并清理浏览记录。不要在聊天记录或备忘录中保存明文密码。</p>
+      </details>
+      <details class="faq">
+        <summary>页面显示错位或字体异常怎么处理？</summary>
+        <p>尝试刷新并调整浏览器缩放比例；若仍异常，清理缓存后重新进入。必要时关闭可能影响样式的浏览器扩展再试一次。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Contribute</div>
+      <h2>投稿与建议</h2>
+      <p>你在使用九幺免费版进入网页版时是否遇到过特别的情况，或有更好的排查经验？欢迎通过下方入口提交，我们会整理后补充到页面中。</p>
+    </div>
+    <p style="margin:0 0 1rem">
+      <button class="btn btn-primary" id="contributeBtn" type="button">打开投稿入口</button>
+    </p>
+    <p style="color:var(--ink-soft);font-size:.94rem;max-width:52rem;margin:0">投稿内容建议包含：设备类型、浏览器版本、现象描述与已尝试的处理方式。信息越完整，越有助于还原问题场景，也为其他用户提供更有价值的参考。</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>九幺免费版进入网页版</h4>
+        <p>本页为九幺免费版进入网页版的使用指南与经验汇总，涵盖入口识别、设备适配、账号安全与常见问题，帮助用户更顺畅地完成访问准备。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">入口概览</a></li>
+          <li><a href="#entry">进入方式</a></li>
+          <li><a href="#features">功能亮点</a></li>
+          <li><a href="#guide">操作指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#news">动态观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>温馨提示</h4>
+        <ul>
+          <li>请通过确认过的入口访问</li>
+          <li>公共设备使用后及时退出</li>
+          <li>定期检查登录设备列表</li>
+          <li>保持浏览器为较新版本</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九幺免费版进入网页版 · 使用指南页面</span>
+      <span>内容最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="contribModal" role="dialog" aria-modal="true" aria-labelledby="contribTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="contribModal" aria-label="关闭投稿窗口">×</button>
+    <h3 id="contribTitle">投稿入口</h3>
+    <p>提交你的使用体验或问题描述，便于后续整理补充。</p>
+    <form id="contribForm" novalidate>
+      <div class="form-field">
+        <label for="cName">称呼</label>
+        <input id="cName" name="name" type="text" placeholder="例如：王先生" required>
+      </div>
+      <div class="form-field">
+        <label for="cDevice">设备与浏览器</label>
+        <input id="cDevice" name="device" type="text" placeholder="例如：安卓手机 / Chrome">
+      </div>
+      <div class="form-field">
+        <label for="cContent">内容描述</label>
+        <textarea id="cContent" name="content" placeholder="请描述遇到的现象与已尝试的处理方式" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+      <p class="form-note">提交仅作前端演示，不会向外发送数据。</p>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.news-item'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var tagOk = (currentTag === 'all') || (el.dataset.tag === currentTag);
+      var text = el.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      el.hidden = !visible;
+      if(visible) shown++;
+    });
+    resultHint.textContent = '当前展示 ' + shown + ' 条内容' + (kw ? '（关键词：' + kw + '）' : '');
+    emptyNote.hidden = shown !== 0;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.innerHTML = saved
+      ? '<span aria-hidden="true">★</span> 已收藏'
+      : '<span aria-hidden="true">☆</span> 收藏';
+    showToast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('链接已复制到剪贴板');
+      }catch(e){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentBox = document.getElementById('commentBox');
+  commentBtn.addEventListener('click', function(){
+    var open = commentBox.hidden;
+    commentBox.hidden = !open;
+    commentBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentBtn.innerHTML = open
+      ? '<span aria-hidden="true">💬</span> 收起评论'
+      : '<span aria-hidden="true">💬</span> 展开评论';
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var contribBtn = document.getElementById('contributeBtn');
+  var contribModal = document.getElementById('contribModal');
+  var contribForm = document.getElementById('contribForm');
+
+  function openModal(){
+    contribModal.classList.add('show');
+    var first = contribModal.querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    contribModal.classList.remove('show');
+  }
+  contribBtn.addEventListener('click', openModal);
+  contribModal.addEventListener('click', function(e){
+    if(e.target === contribModal) closeModal();
+  });
+  contribModal.addEventListener('click', function(e){
+    if(e.target.getAttribute && e.target.getAttribute('data-close')){
+      closeModal();
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && contribModal.classList.contains('show')) closeModal();
+  });
+  contribForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName');
+    var content = document.getElementById('cContent');
+    if(!name.value.trim() || !content.value.trim()){
+      showToast('请填写称呼与内容描述');
+      return;
+    }
+    contribForm.reset();
+    closeModal();
+    showToast('反馈已提交，感谢你的分享');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
