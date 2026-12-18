@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学校要求光着表演_校园舞台着装争议_校园表演规范讨论</title>
+<meta name="description" content="围绕学校要求光着表演引发的讨论，梳理校园舞台着装、表演安全、家校沟通与学生权益的理性观点，提供可执行的沟通与制度建议。">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f8fb8;
+  --brand-3:#0e3f5e;
+  --accent:#e7a13a;
+  --ink:#17252f;
+  --muted:#5a6b78;
+  --line:#dbe5ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#1e7d5a;
+  --warn:#b45309;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(16,48,70,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-3);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.5px;color:var(--brand-3)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;font-size:.93rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#e8f2f8;color:var(--brand-3)}
+nav.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-3);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(47,143,184,.28),transparent 60%),
+    radial-gradient(700px 400px at 0% 110%,rgba(231,161,58,.18),transparent 60%),
+    linear-gradient(160deg,#f7fbfd 0%,#eaf3f8 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.8rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.8rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);
+  background:#e6f1f8;border-radius:999px;padding:.28rem .8rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.85rem);line-height:1.24;margin:.2rem 0 1rem;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{font-size:clamp(1rem,1.7vw,1.08rem);color:var(--muted);margin:0 0 1.5rem;max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.7rem 1.25rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  background:var(--brand);color:#fff;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{background:var(--brand-3);transform:translateY(-2px);box-shadow:0 10px 20px rgba(31,95,139,.25)}
+.btn.ghost{background:#fff;color:var(--brand-3);border:1px solid var(--line)}
+.btn.ghost:hover{background:#eef6fb;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;
+  background:#fff;
+}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--muted);background:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:32rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-3);line-height:1.2}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* generic sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1rem}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin:.1rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2)}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8e8}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+  background:#e8f2f8;color:var(--brand);margin-bottom:.6rem;
+}
+.badge.amber{background:#fdf1dd;color:var(--warn)}
+.badge.green{background:#e3f4ec;color:var(--ok)}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;margin-bottom:1.2rem;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-3)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:360px}
+.search-wrap input{
+  flex:1;min-width:0;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;
+  background:#fbfdfe;color:var(--ink);font-size:.92rem;
+}
+.search-wrap input:focus{border-color:var(--brand-2);background:#fff}
+.result-tip{font-size:.84rem;color:var(--muted);margin:0 0 .8rem}
+
+/* article cards */
+.article-card{display:flex;flex-direction:column;gap:.6rem}
+.article-card .meta{display:flex;gap:.7rem;font-size:.78rem;color:var(--muted);flex-wrap:wrap}
+.article-card .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;
+  transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-3);background:#f2f9fc}
+.mini-btn.liked{background:#ffe9e9;border-color:#f3b4b4;color:#b32020}
+.mini-btn.saved{background:#fff4e0;border-color:#e9c37e;color:#8a5507}
+.empty-tip{display:none;text-align:center;padding:2rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* detail / analysis */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3.5vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem;color:#2b3b47}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:#e3f4ec;color:var(--ok);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.2rem;
+}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+  transition:box-shadow .2s,transform .2s;
+}
+.timeline li:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.timeline .dot{
+  width:.9rem;height:.9rem;border-radius:50%;background:var(--brand-2);margin-top:.5rem;
+  box-shadow:0 0 0 5px rgba(47,143,184,.15);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* faq */
+.faq{display:grid;gap:.65rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.9rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fafd}
+.faq-q .arrow{transition:transform .22s;color:var(--brand-2);font-size:.85rem}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--muted);font-size:.93rem}
+.faq-a p{margin:.2rem 0 1rem}
+
+/* cta band */
+.cta{
+  background:linear-gradient(140deg,var(--brand-3),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.cta h2{margin:.1rem 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.75rem)}
+.cta p{margin:0;color:#d7eaf6;font-size:.96rem}
+.cta .btn{background:var(--accent);color:#3a2500}
+.cta .btn:hover{background:#f3b957}
+.cta-tag{font-size:.75rem;letter-spacing:2px;font-weight:800;color:#9fd0ea}
+
+/* footer */
+footer{background:#0d2c3f;color:#c9dce8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer p{font-size:.88rem;color:#a9c3d3;margin:0 0 .5rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{font-size:.88rem;color:#a9c3d3;transition:color .18s}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb0c2;
+}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0d2c3f;color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,30,44,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.1rem}
+.modal p{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
+.modal .close{
+  float:right;border:0;background:#eef4f8;border-radius:8px;width:30px;height:30px;cursor:pointer;color:var(--muted);
+}
+.to-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,95,139,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-3);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 4vw 1rem;
+    box-shadow:0 14px 30px rgba(16,48,70,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{padding:.65rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-wrap{max-width:none}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"学校要求光着表演",
+  "url":"https://example.com/school-bare-performance",
+  "description":"围绕学校要求光着表演引发的校园舞台着装争议，梳理表演规范、学生权益与家校沟通的理性观点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"校园表演规范观察",
+    "url":"https://example.com"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="学校要求光着表演 首页">
+      <span class="mark">表</span>
+      <span>学校要求光着表演</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航">☰</button>
+    <nav class="main-nav" id="mainnav" aria-label="页内导航">
+      <ul>
+        <li><a href="#situation" data-nav="situation">现场观察</a></li>
+        <li><a href="#voices" data-nav="voices">多方声音</a></li>
+        <li><a href="#principles" data-nav="principles">规范原则</a></li>
+        <li><a href="#process" data-nav="process">沟通流程</a></li>
+        <li><a href="#faq" data-nav="faq">常见问答</a></li>
+        <li><a href="#contact" data-nav="contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园舞台 · 着装与边界</span>
+        <h1>学校要求光着表演，该如何<em>理性看待</em>与妥善处理</h1>
+        <p class="lead">当“学校要求光着表演”出现在排练通知里，它触碰的不只是一次舞台效果，更是学生的身体边界、安全感与家校信任。这里整理现场现象、多方声音、可执行的规范原则和沟通流程，帮助家长、教师与学生把争议变成一次建设性的对话。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#situation">查看现场观察</a>
+          <a class="btn ghost" href="#process">获取沟通流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6</b><span>个核心议题</span></div>
+          <div class="stat"><b>12</b><span>条沟通建议</span></div>
+          <div class="stat"><b>4</b><span>步处理路径</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=80" alt="校园舞台排练现场，教师在台下指导表演队形与着装安全" loading="eager" width="900" height="600">
+        <figcaption>舞台排练应同步确认着装方案、彩排安全与拍摄授权。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="situation">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">现场观察</span>
+        <h2>“学校要求光着表演”是怎么发生的：六个常见场景</h2>
+        <p>多数争议并非源于恶意，而是来自信息不对称、表达含糊和审美目标对安全边界的挤压。理解发生机制，才有后续的修正空间。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge">通知含糊</span>
+          <h3>排练通知只写“光着”</h3>
+          <p>通知里出现“学校要求光着表演”这类表述时，往往没有说明是赤脚、露肩、还是其他安排。措辞不清会让家长立即联想到风险，也让教师难以解释执行尺度。</p>
+        </article>
+        <article class="card">
+          <span class="badge">审美优先</span>
+          <h3>追求舞台效果的单一标准</h3>
+          <p>部分节目为了视觉冲击，把服装简化当作“干净统一”。但舞台效果不应以削弱学生的舒适感和安全感为代价，尤其涉及未成年人时更需要前置评估。</p>
+        </article>
+        <article class="card">
+          <span class="badge amber">沟通缺位</span>
+          <h3>家长会后才开始了解</h3>
+          <p>不少家庭是在彩排临近时才知道具体着装要求。缺少提前告知与书面确认，会让“学校要求光着表演”变成一场被动应对的突发事件。</p>
+        </article>
+        <article class="card">
+          <span class="badge amber">从众压力</span>
+          <h3>不敢单独提出异议</h3>
+          <p>学生担心被视为“不合群”，家长担心影响评优与班级关系。这种压力使真实感受被压下去，问题反而在临近演出时集中爆发。</p>
+        </article>
+        <article class="card">
+          <span class="badge green">拍摄风险</span>
+          <h3>影像传播边界不清</h3>
+          <p>舞台表演常伴随拍照与录像。如果事先没有说明拍摄范围、用途与保存方式，涉及光着表演的争议会被进一步放大，带来长期困扰。</p>
+        </article>
+        <article class="card">
+          <span class="badge green">安全细节</span>
+          <h3>温度、道具与舞台粗糙面</h3>
+          <p>冬季排练室温度偏低、舞台地面摩擦或道具边缘锐利，都可能让着装简化变成安全隐患。规范讨论需要落到具体风险，而不是停留在态度争论。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">多方声音</span>
+        <h2>围绕学校要求光着表演，家长、教师与学生分别在意什么</h2>
+        <p>把不同立场放在同一张桌上，才能找到共同点。以下内容按主题筛选，支持按关键词检索。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="家长" aria-pressed="false">家长</button>
+          <button class="chip" data-filter="教师" aria-pressed="false">教师</button>
+          <button class="chip" data-filter="学生" aria-pressed="false">学生</button>
+          <button class="chip" data-filter="安全" aria-pressed="false">安全</button>
+        </div>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="搜索观点关键词，如：拍摄、安全、替代" aria-label="搜索观点">
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip">当前显示 6 条观点。</p>
+
+      <div class="grid-3" id="voiceList">
+        <article class="card article-card" data-tags="家长 安全">
+          <span class="badge">家长</span>
+          <h3>希望先看到书面方案</h3>
+          <p>家长最关心的不是服装款式本身，而是学校是否有清楚的书面说明：为什么要这样安排、有哪些替代选择、孩子不舒服时怎么反馈。清楚的信息能显著降低焦虑。</p>
+          <div class="meta"><span>代表性问题</span><span>着装说明</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="18">赞 <b>18</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="教师 安全">
+          <span class="badge">教师</span>
+          <h3>排练时间紧，沟通容易简化</h3>
+          <p>教师普遍反映排练周期短、任务重，口头交代往往代替书面通知。解决办法不是追责个人，而是把着装确认写进排练流程，让确认动作变得省时且可追溯。</p>
+          <div class="meta"><span>流程优化</span><span>排练通知</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="24">赞 <b>24</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="学生 家长">
+          <span class="badge">学生</span>
+          <h3>想要被听见的“不合适”</h3>
+          <p>学生更在意的是：提出不舒服时会不会被当成不配合。允许匿名反馈、允许不公开理由地选择替代方案，是保护学生表达意愿的关键设计。</p>
+          <div class="meta"><span>表达安全</span><span>匿名反馈</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="31">赞 <b>31</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="安全 教师">
+          <span class="badge amber">安全</span>
+          <h3>拍摄与传播必须提前约定</h3>
+          <p>涉及光着表演的节目，影像用途、拍摄者范围、后续保存与删除方式都应事先明确。学校发布内容前应取得监护人同意，并避免可识别个人的画面扩散。</p>
+          <div class="meta"><span>影像授权</span><span>传播边界</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="27">赞 <b>27</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="家长 学生">
+          <span class="badge">家长</span>
+          <h3>需要可执行的家校联络人</h3>
+          <p>家长希望有一条明确的反馈路径，而不是在群里被淹没。指定年级联络人、给出统一回复时限，能把情绪化争论转成具体问题清单。</p>
+          <div class="meta"><span>反馈机制</span><span>联络人</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="15">赞 <b>15</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="教师 安全 家长">
+          <span class="badge green">共识</span>
+          <h3>提供同等体面的替代方案</h3>
+          <p>统一着装并不等于只能有一种方案。给出一到两款得体的替代搭配，既保住舞台整体效果，也让学生根据自身舒适度做选择，争议往往在此时明显缓和。</p>
+          <div class="meta"><span>替代方案</span><span>舞台统一</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="36">赞 <b>36</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的观点，试试更短的关键词，例如“安全”“替代”“拍摄”。</p>
+    </div>
+  </section>
+
+  <section id="principles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">规范原则</span>
+        <h2>从学校要求光着表演到清晰边界：五条可落地的原则</h2>
+        <p>原则的意义在于让每一次排练都有据可依，而不是让教师和学生在现场临场猜测。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=80" alt="学生在舞台侧幕等候，教师与家长代表核对节目单和着装方案" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <ul class="check-list">
+            <li><b>必要性说明：</b>任何涉及着装简化的安排，都应说明艺术目的与替代方案，而不是只给出结论。</li>
+            <li><b>舒适优先：</b>学生有权选择同等得体的替代搭配，且不因选择替代而在评分或角色分配上受影响。</li>
+            <li><b>安全兜底：</b>确认排练室温度、地面状况、道具边缘与突发情况处理方式，把风险控制写进流程。</li>
+            <li><b>书面确认：</b>通知以书面形式发出，家长与学生在规定时间内确认，疑问统一收集回应。</li>
+            <li><b>影像可控：</b>拍摄授权、用途范围和保存期限提前约定，未经许可不得对外传播个人可识别画面。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">沟通流程</span>
+        <h2>出现争议后的四步处理路径</h2>
+        <p>把“学校要求光着表演”当作一个待澄清的问题，而不是一次对抗。按顺序推进，通常能在两周内形成各方都能接受的方案。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>第一步：收集事实与书面记录</h3>
+            <p>整理通知原文、排练时间、具体着装要求与相关照片，明确哪些是明确要求、哪些是口头传话。事实清晰后，讨论就不再依赖印象。</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>第二步：提出具体问题清单</h3>
+            <p>把担心转成可回答的问题，例如“是否有同等得体的替代方案”“排练室温度如何保障”“表演影像是否对外发布”。问题越具体，回应越有效率。</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>第三步：与年级联络人约定反馈时限</h3>
+            <p>通过指定联络人递交问题清单，并约定书面回复时间。多方意见由联络人汇总，避免重复沟通和情绪升级。</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>第四步：形成书面共识并复盘</h3>
+            <p>将最终着装方案、替代选择和拍摄规则写入节目单附页，演出后复盘执行中的问题，作为下一次排练的改进依据。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于校园表演着装的六个高频问题</h2>
+        <p>点击问题展开答案，帮助你快速确认下一步该做什么。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学校要求光着表演，可以拒绝吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>学生与家长可以表达不适并申请替代方案。关键在于先书面提出申请，说明具体困难与替代建议，学校通常有责任提供同等得体的选择，并保障学生不因提出申请而受到不利对待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断着装要求是否合理？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以从四个角度判断：是否有明确的艺术目的与说明、是否提供替代选择、是否有安全与温度保障、是否有影像传播的边界约定。四点都缺失时，建议先沟通再决定是否参与。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家长之间意见不一致怎么办？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>把讨论集中在可执行的方案上，而不是互相评价。先汇总大家共同接受的最低标准，例如“必须有替代款”“必须限制拍摄范围”，再整体提交给学校。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">已经拍下的排练影像该如何处理？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>应立即书面提出删除或限制传播的要求，明确影像范围与用途。若涉及未成年人且未经监护人同意，可要求学校说明处理流程并确认删除结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">替代方案会不会影响节目整体效果？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>通过统一色系、统一剪裁与配饰，替代款仍能保持舞台整体感。多数情况下，提前确定替代款并把它们纳入彩排，比临时调整更节省时间，也能避免表演时的紧张。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">沟通无果时还能做什么？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>按顺序记录每次沟通的时间与内容，向年级或学校层面的负责人提交书面意见，必要时通过家长委员会协商。全程保持事实陈述，避免对抗性表达，有助于问题被正面处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="cta-tag">参与与反馈</span>
+          <h2>把你的经历整理成一条可执行的建议</h2>
+          <p>我们持续收集与校园表演着装相关的真实困惑与解决经验，将匿名整理为沟通模板与建议清单，供更多家庭参考。你的具体问题，往往就是最有价值的改进线索。</p>
+          <div class="hero-actions" style="margin-top:1.1rem">
+            <button class="btn" id="openModal">投稿与反馈</button>
+            <button class="btn ghost" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div>
+          <p style="color:#cfe6f3;font-size:.9rem;margin:0">提示：投稿时请勿包含可识别个人身份的信息，涉及具体学校与班级名称可做匿名处理。我们会优先整理带有明确时间、流程与结果记录的案例。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>学校要求光着表演</h4>
+        <p>聚焦校园舞台着装争议，提供理性的观察、规范原则与沟通路径，帮助家长、教师与学生把问题谈清楚。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#situation">现场观察</a></li>
+          <li><a href="#voices">多方声音</a></li>
+          <li><a href="#principles">规范原则</a></li>
+          <li><a href="#process">沟通流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用建议</h4>
+        <ul>
+          <li><a href="#process">按四步流程推进沟通</a></li>
+          <li><a href="#principles">核对五条规范原则</a></li>
+          <li><a href="#voices">筛选不同立场的声音</a></li>
+          <li><a href="#contact">提交匿名案例反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 学校要求光着表演 · 校园表演规范观察</span>
+      <span>内容为讨论与建议性质，具体安排请以学校书面通知与当地相关规定为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p>请简要描述你遇到的情况：表演场合、着装要求、沟通方式与目前结果。提交后我们会在整理时做匿名处理，并优先回应可操作的问题。</p>
+    <label for="fb" style="display:block;font-size:.86rem;color:var(--muted);margin-bottom:.35rem">反馈内容</label>
+    <textarea id="fb" rows="4" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.92rem" placeholder="例如：排练通知中的着装表述、孩子的不适、已尝试的沟通方式……"></textarea>
+    <div style="margin-top:.9rem;display:flex;gap:.6rem;justify-content:flex-end">
+      <button class="btn ghost" id="cancelModal">取消</button>
+      <button class="btn" id="submitModal">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.setAttribute('aria-current', current && a.getAttribute('href') === '#'+current.id ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  // 筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#voiceList .article-card'));
+  var search = document.getElementById('search');
+  var resultTip = document.getElementById('resultTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function apply(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var tags = c.getAttribute('data-tags') || '';
+      var text = c.textContent.toLowerCase();
+      var matchFilter = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var ok = matchFilter && matchQuery;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultTip.textContent = '当前显示 ' + shown + ' 条观点。';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+  search.addEventListener('input', apply);
+
+  // 点赞 / 收藏
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var b = like.querySelector('b');
+      var n = parseInt(b.textContent,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        b.textContent = n - 1;
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');
+        b.textContent = n + 1;
+        showToast('感谢你的认同');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.setAttribute('aria-pressed', on ? 'true' : 'false');
+      save.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var isOpen = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      if(isOpen){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 24 + 'px';
+      }
+    });
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  function openModal(){ mask.classList.add('open'); document.getElementById('fb').focus(); }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('cancelModal').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitModal').addEventListener('click', function(){
+    var v = document.getElementById('fb').value.trim();
+    if(v.length < 6){ showToast('请至少填写 6 个字的反馈内容'); return; }
+    document.getElementById('fb').value = '';
+    closeModal();
+    showToast('已提交，感谢你的反馈');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
